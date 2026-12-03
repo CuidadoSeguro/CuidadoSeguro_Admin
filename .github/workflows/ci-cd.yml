@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 env:
-  IMAGE_NAME: cuidado-seguro-backend
+  IMAGE_NAME: cuidadoseguro_admin
   SERVICE_PORT: 8080
   AWS_REGION: us-east-1
 
