@@ -67,3 +67,4 @@ queues:
 logging:
   level:
     org.springframework.security.oauth2: ${LOG_LEVEL_OAUTH2:INFO}
+
