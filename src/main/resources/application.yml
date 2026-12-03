@@ -21,7 +21,7 @@ spring:
         dialect: org.hibernate.dialect.MySQLDialect
 
   kafka:
-    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:http://cuidado-seguro-alb-841276808.us-east-1.elb.amazonaws.com:9092}
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:http://cs-kafka-broker-nlb-cb2b07ebafd023d6.elb.us-east-1.amazonaws.com9092}
     producer:
       key-serializer: org.apache.kafka.common.serialization.StringSerializer
       value-serializer: org.apache.kafka.common.serialization.StringSerializer
@@ -67,4 +67,3 @@ queues:
 logging:
   level:
     org.springframework.security.oauth2: ${LOG_LEVEL_OAUTH2:INFO}
-
