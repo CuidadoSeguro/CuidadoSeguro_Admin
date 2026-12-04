@@ -2,7 +2,7 @@ name: CI/CD — CuidadoSeguro Admin
 
 on:
   push:
-    branches: [main]
+    branches: [main,feature-PDF-y-correo]
   workflow_dispatch:
 
 env:
